@@ -114,16 +114,4 @@ Salvamento do modelo
 Predição com novos dados
 ```
 
-## Próximos passos
-
-Algumas ideias para evoluir o projeto:
-
-- adicionar uma API com FastAPI;
-- criar uma interface com Streamlit;
-- comparar diferentes algoritmos;
-- adicionar testes automatizados;
-- publicar o modelo em algum serviço de cloud.
-
-## Licença
-
-Projeto livre para estudo e portfólio.
+Desenvolvido por Alexandre Persi(☞ﾟヮﾟ)☞
